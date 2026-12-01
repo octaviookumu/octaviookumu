@@ -15,7 +15,7 @@ I'm a **software engineer** who is getting deeper into **backend** and **cloud**
 ```bash
 $ npx meet-octavian
 
-✿ role         Web Developer
+✿ role         Software Engineer
 ✿ exploring    Backend and Cloud
 ✿ based in     Nairobi, Kenya
 ✿ open to      collaborating on projects
