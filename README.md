@@ -8,9 +8,7 @@
 
 ## Overview
 
-I'm a **web developer** who is getting deeper into **cloud technologies**. I like building things that work well in the browser and run reliably once they're deployed.
-
-I'm always looking for projects to collaborate on, so if you're building something and could use another pair of hands, say hello.
+I'm a **software engineer** who is getting deeper into **backend** and **cloud** technologies. I like building things and am always looking for projects to collaborate on. So if you're building something and could use another pair of hands, say hello.
 
 ## Quickstart
 
@@ -18,10 +16,9 @@ I'm always looking for projects to collaborate on, so if you're building somethi
 $ npx meet-octavian
 
 ✿ role         Web Developer
-✿ exploring    Cloud (add the platform: AWS, Azure, GCP...)
+✿ exploring    Backend and Cloud
 ✿ based in     Nairobi, Kenya
 ✿ open to      collaborating on projects
-✿ ask me       web development, getting started with the cloud
 ```
 
 ## Featured work
