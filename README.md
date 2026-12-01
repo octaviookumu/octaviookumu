@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Octavian Okumu 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&color=38BDF8&center=true&vCenter=true&width=620&lines=Web+developer+exploring+the+cloud;Building+things+for+the+web;Open+to+collaborating+on+projects" alt="Typing animation: Web developer exploring the cloud, building things for the web, open to collaborating on projects"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+engineer+exploring+the+cloud;Building+things+for+the+web;Open+to+collaborating+on+projects" alt="Typing animation: Software engineer exploring the cloud, building things for the web, open to collaborating on projects"/>
 </p>
 
 ---
